@@ -1,0 +1,21 @@
+-- Seed DSA Topics
+INSERT INTO public.dsa_topics (name, slug, description, display_order) VALUES
+  ('Arrays', 'arrays', 'Array manipulation, searching, and sorting problems', 1),
+  ('Strings', 'strings', 'String processing, pattern matching, and manipulation', 2),
+  ('Linked Lists', 'linked-lists', 'Singly, doubly linked lists and operations', 3),
+  ('Stacks & Queues', 'stacks-queues', 'Stack and queue based problems', 4),
+  ('Trees', 'trees', 'Binary trees, BST, and tree traversals', 5),
+  ('Graphs', 'graphs', 'Graph traversal, shortest path, and connectivity', 6),
+  ('Dynamic Programming', 'dynamic-programming', 'Optimal substructure and overlapping subproblems', 7),
+  ('Greedy', 'greedy', 'Greedy choice property problems', 8),
+  ('Backtracking', 'backtracking', 'Constraint satisfaction and combinatorial problems', 9),
+  ('Binary Search', 'binary-search', 'Search space reduction problems', 10),
+  ('Bit Manipulation', 'bit-manipulation', 'Bitwise operations and tricks', 11),
+  ('Heap / Priority Queue', 'heap-priority-queue', 'Heap-based problems and priority queues', 12),
+  ('Trie', 'trie', 'Prefix tree problems', 13),
+  ('Sliding Window', 'sliding-window', 'Fixed and variable size window problems', 14),
+  ('Two Pointers', 'two-pointers', 'Two pointer technique problems', 15),
+  ('Math', 'math', 'Mathematical and number theory problems', 16),
+  ('Sorting', 'sorting', 'Sorting algorithms and related problems', 17),
+  ('Hashing', 'hashing', 'Hash map and hash set problems', 18),
+  ('Recursion', 'recursion', 'Recursive problem solving', 19);
