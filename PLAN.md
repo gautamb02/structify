@@ -354,21 +354,21 @@ structify/
 
 ### Phase 1: Foundation + Auth
 - [x] Plan created
-- [ ] Initialize Next.js + Tailwind + shadcn/ui
-- [ ] Install all dependencies
-- [ ] Supabase client setup (browser, server, middleware)
-- [ ] Auth middleware for route protection
-- [ ] Database: profiles table + auth trigger + RLS
-- [ ] Auth pages: login, signup, forgot-password, callback
-- [ ] Dashboard layout shell: collapsible sidebar, header, theme toggle, user-nav
+- [x] Initialize Next.js + Tailwind + shadcn/ui
+- [x] Install all dependencies
+- [x] Supabase client setup (browser, server, middleware)
+- [x] Auth middleware for route protection
+- [x] Database: profiles table + auth trigger + RLS
+- [x] Auth pages: login, signup, forgot-password, callback
+- [x] Dashboard layout shell: collapsible sidebar, header, theme toggle, user-nav
 
 ### Phase 2: DSA Module
-- [ ] Database: dsa_topics, dsa_questions, dsa_playlists, dsa_playlist_items + RLS + seed
-- [ ] Zod schemas + Server Actions + query functions
-- [ ] DSA landing (topic grid with progress)
-- [ ] Topic question list with filters
-- [ ] Question CRUD + solved toggle + revision tracker + notes
-- [ ] Playlists: create, manage, reorder
+- [x] Database: dsa_topics, dsa_questions, dsa_playlists, dsa_playlist_items + RLS + seed
+- [x] Zod schemas + Server Actions + query functions
+- [x] DSA landing (topic grid with progress)
+- [x] Topic question list with filters
+- [x] Question CRUD + solved toggle + revision tracker + notes
+- [x] Playlists: create, manage, reorder
 
 ### Phase 3: LLD Module
 - [ ] Database: lld tables + RLS + seed + lld-diagrams bucket
