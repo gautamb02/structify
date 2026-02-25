@@ -1,9 +1,13 @@
 import { createClient } from "@/lib/supabase/server";
-import type { LldAttachment } from "@/types/lld";
+
+interface AttachmentForSigning {
+  id: string;
+  file_path: string;
+}
 
 export async function getSignedUrls(
   bucket: "lld-diagrams" | "hld-diagrams",
-  attachments: LldAttachment[]
+  attachments: AttachmentForSigning[]
 ): Promise<Record<string, string>> {
   if (attachments.length === 0) return {};
 
