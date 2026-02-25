@@ -371,11 +371,11 @@ structify/
 - [x] Playlists: create, manage, reorder
 
 ### Phase 3: LLD Module
-- [ ] Database: lld tables + RLS + seed + lld-diagrams bucket
-- [ ] Shared components: markdown editor/renderer, file uploader
-- [ ] LLD concepts + notes with code snippets
-- [ ] LLD questions with diagrams
-- [ ] Diagram gallery with upload/delete
+- [x] Database: lld tables + RLS + seed + lld-diagrams bucket
+- [x] Shared components: markdown editor/renderer, file uploader
+- [x] LLD concepts + notes with code snippets
+- [x] LLD questions with diagrams
+- [x] Diagram gallery with upload/delete
 
 ### Phase 4: HLD Module
 - [ ] Database: hld tables + RLS + seed + hld-diagrams bucket
