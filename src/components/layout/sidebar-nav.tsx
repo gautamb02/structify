@@ -24,6 +24,7 @@ const navItems = [
     icon: Code2,
     children: [
       { title: "Topics", href: "/dsa" },
+      { title: "Striver's Sheet", href: "/dsa/sheet" },
       { title: "Playlists", href: "/dsa/playlists" },
     ],
   },
