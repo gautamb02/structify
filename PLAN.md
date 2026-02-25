@@ -378,10 +378,10 @@ structify/
 - [x] Diagram gallery with upload/delete
 
 ### Phase 4: HLD Module
-- [ ] Database: hld tables + RLS + seed + hld-diagrams bucket
-- [ ] HLD concepts + notes
-- [ ] HLD questions with template answer editor (8 sections)
-- [ ] Architecture diagram support
+- [x] Database: hld tables + RLS + seed + hld-diagrams bucket
+- [x] HLD concepts + notes
+- [x] HLD questions with template answer editor (8 sections)
+- [x] Architecture diagram support
 
 ### Phase 5: Dashboard + Polish
 - [ ] Dashboard: stats, progress bars, recent activity
