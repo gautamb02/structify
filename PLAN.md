@@ -384,10 +384,10 @@ structify/
 - [x] Architecture diagram support
 
 ### Phase 5: Dashboard + Polish
-- [ ] Dashboard: stats, progress bars, recent activity
-- [ ] Responsive design (mobile sidebar)
-- [ ] Error/loading states
-- [ ] Settings page
+- [x] Dashboard: stats, progress bars, recent activity
+- [x] Responsive design (mobile sidebar — already built in Phase 1)
+- [x] Error/loading states
+- [x] Settings page
 
 ---
 
